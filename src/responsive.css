@@ -1,0 +1,57 @@
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'header'
+      'main'
+      'footer';
+    background: url(./images/bg-mobile.svg) no-repeat;
+    background-size: contain;
+    background-color: hsl(257, 40%, 49%);
+    text-align: center;
+  }
+
+  .logo {
+    height: auto;
+    width: 15rem;
+    margin-bottom: 2rem;
+  }
+
+  .principal-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .illustration {
+    width: 80%;
+    height: auto;
+    padding-left: 0;
+  }
+
+  .section-two {
+    padding: 2rem;
+    margin-left: 0;
+    gap: 1.5rem;
+    height: auto;
+  }
+
+  .section-two h1 {
+    font-size: 2.8rem;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .section-two p {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+  
+ .section-two .btn-register {
+    margin: 0 auto;
+  }
+
+  .footer .icons {
+    justify-content: center;
+    margin: 2rem 0;
+  }
+}
